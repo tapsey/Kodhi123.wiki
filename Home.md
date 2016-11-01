@@ -2,7 +2,7 @@
 
 
 ## Kodhi123 is a computer programming introductory tool.  
-The tool offers a drag and drop interface to learn computer programming in.  
+The tool offers a drag and drop interface to learn computer programming in vernacular.  
 The tool is annotated in vernacular to make it more intuitive.  
 
 
