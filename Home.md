@@ -10,5 +10,5 @@ The tool is annotated in vernacular to make it more intuitive.
 -User interface improvements.  
 -Introductory interactive tutorial on how to use the tool.  
 -Introductory literature on the basics of computer programming required for user not to get confused with programming terms presented in the UI.  
--Fix bug in the assignment operator.
+-Fix bug in the assignment operator.  
 -Proper code documentation (On going).
