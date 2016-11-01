@@ -6,7 +6,7 @@ The tool offers a drag and drop interface to learn computer programming in verna
 The tool is annotated in vernacular to make it more intuitive.  
 
 
-### The project is currently very minimalistic there is need for the following:
+### The project is still very minimal there is need for the following:
 -User interface improvements.  
 -Introductory interactive tutorial on how to use the tool.  
 -Introductory literature on the basics of computer programming required for user not to get confused with programming terms presented in the UI.  
