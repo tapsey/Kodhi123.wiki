@@ -12,3 +12,4 @@ The tool is annotated in vernacular to make it more intuitive.
 -Introductory literature on the basics of computer programming required for user not to get confused with programming terms presented in the UI.  
 -Fix bug in the assignment operator.  
 -Proper code documentation (On going).
+-Ability to save user project on exit.
